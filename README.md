@@ -82,4 +82,9 @@ University Software Engineering Project.
 
 These are test credentials only, not real campus accounts.
 
+# Limitations
+- Fine payment is simulated; no real payment gateway is connected.
+- Permit verification is manual, not camera/ANPR based.
+- Reservation expiration is triggered through the program's expiration option; it is not a background service.
+- Parking spaces and zones are currently initialized in memory rather than persisted.
 
