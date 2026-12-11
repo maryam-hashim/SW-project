@@ -68,3 +68,18 @@ This project is a prototype for educational purposes. Passwords are stored in pl
 ## Project Type
 
 University Software Engineering Project.
+
+
+## Demo accounts
+
+| Role | ID | Password |
+|---|---:|---|
+| Student | 1 | 1234 |
+| Faculty/Staff | 2 | 1234 |
+| Security Officer | 3 | 1234 |
+| Parking Administrator | 4 | 1234 |
+| System Administrator | 5 | 1234 |
+
+These are test credentials only, not real campus accounts.
+
+
